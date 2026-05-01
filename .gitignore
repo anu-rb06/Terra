@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Python
+.venv/
+
+# Keys (VERY IMPORTANT)
+*.pem
+terra-key-ec2
+
+# OS / misc
+.vscode/
+.idea/
